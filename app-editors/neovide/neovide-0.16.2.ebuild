@@ -442,7 +442,7 @@ CRATES="
 	zvariant_derive@5.8.0
 	zvariant_utils@3.2.1
 "
-PYTHON_COMPAT=( python3_{10..14} )
+PYTHON_COMPAT=( python3_{10..15} )
 
 inherit cargo desktop python-any-r1 xdg-utils
 
@@ -454,7 +454,7 @@ SKIA_COMMIT="319323662b1685a112f5"
 SRC_URI="
 	https://codeload.github.com/neovide/neovide/tar.gz/refs/tags/${PV} -> ${P}.tar.gz
 	amd64? ( https://github.com/rust-skia/skia-binaries/releases/download/${SKIA_VERSION}/skia-binaries-${SKIA_COMMIT}-x86_64-unknown-linux-gnu-egl-gl-jpegd-jpege-pdf-svg-textlayout-wayland-x11.tar.gz -> skia-binaries-${SKIA_VERSION}-amd64.tar.gz )
-	arm64? ( https://github.com/rust-skia/skia-binaries/releases/download/${SKIA_VERSION}/skia-binaries-${SKIA_COMMIT}-x86_64-unknown-linux-gnu-egl-gl-jpegd-jpege-pdf-svg-textlayout-wayland-x11.tar.gz -> skia-binaries-${SKIA_VERSION}-arm64.tar.gz )
+	arm64? ( https://github.com/rust-skia/skia-binaries/releases/download/${SKIA_VERSION}/skia-binaries-${SKIA_COMMIT}-aarch64-unknown-linux-gnu-egl-gl-jpegd-jpege-pdf-svg-textlayout-wayland-x11.tar.gz -> skia-binaries-${SKIA_VERSION}-arm64.tar.gz )
 	${CARGO_CRATE_URIS}
 "
 LICENSE="
@@ -475,7 +475,7 @@ COMMON_DEPEND="
 	media-libs/fontconfig:=
 	media-libs/freetype
 	media-libs/freeglut
-	sys-libs/zlib
+	virtual/zlib
 "
 
 DEPEND="

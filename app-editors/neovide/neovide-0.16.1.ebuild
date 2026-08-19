@@ -443,7 +443,7 @@ CRATES="
 	zvariant_utils@3.2.1
 "
 
-PYTHON_COMPAT=( python3_{10..14} )
+PYTHON_COMPAT=( python3_{10..15} )
 
 inherit cargo desktop python-any-r1 xdg-utils
 
@@ -476,7 +476,7 @@ COMMON_DEPEND="
 	media-libs/fontconfig:=
 	media-libs/freetype
 	media-libs/freeglut
-	sys-libs/zlib
+	virtual/zlib
 "
 
 DEPEND="
