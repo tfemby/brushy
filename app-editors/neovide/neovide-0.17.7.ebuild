@@ -479,7 +479,7 @@ DEPEND="
 
 RDEPEND="
 	${COMMON_DEPEND}
-	>=app-editors/neovim-0.10.0
+	>=app-editors/neovim-0.12.0
 "
 
 BDEPEND="
