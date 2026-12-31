@@ -3,10 +3,11 @@ https://www.reddit.com/r/rust/comments/nyjlhn/cxx_linking_errors_to_opengl_in_li
 
 --- a/neovide/build.rs
 +++ a/neovide/build.rs
-@@ -5,4 +5,6 @@
+@@ -5,4 +5,7 @@
          res.set_icon("assets/neovide.ico");
          res.compile().expect("Could not attach exe icon");
      }
 +    println!("cargo:rustc-link-arg=-lGL");
 +    println!("cargo:rustc-link-arg=-lEGL");
++    println!("cargo:rustc-link-arg=-lfreetype")
  }
